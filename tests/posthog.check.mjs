@@ -47,3 +47,15 @@ test('actual HTTP intake receives one sanitized event and rejects failed deliver
   status=503;assert.equal(await capturePublicPageview('public-write-token',{...context,pathname:'/'},send),'failed');
  } finally { server.closeAllConnections();await new Promise(resolve=>server.close(resolve)); }
 });
+// The site CSP must allow the capture endpoint, or the browser drops every
+// pageview silently (connect-src covers fetch with keepalive).
+test('CSP connect-src allows the PostHog capture host', async () => {
+ const { readFile } = await import('node:fs/promises');
+ const config = await readFile(new URL('../next.config.ts', import.meta.url), 'utf8');
+ const connectSrc = (config.match(/connect-src([^;]*);/) || [])[1] || '';
+ const captureOrigin = new URL('https://us.i.posthog.com/i/v0/e/').origin;
+ assert.ok(connectSrc.split(/\s+/).includes(captureOrigin), `connect-src lacks ${captureOrigin}: ${connectSrc}`);
+ const requests=[];
+ await capturePublicPageview('public-write-token',{...context,pathname:'/'},async(...args)=>{requests.push(args);return {ok:true}});
+ assert.equal(new URL(requests[0][0]).origin, captureOrigin);
+});
