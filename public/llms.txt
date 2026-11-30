@@ -1,6 +1,6 @@
 # IsoMap
 
-> IsoMap is a planned isochrone (drive-time) mapping API for developers, aimed at field service, real estate and logistics software. The API is not available yet: there is no public endpoint, signup or API key.
+> IsoMap is a planned isochrone (drive-time) mapping API for developers, aimed at field service, real estate and logistics software. The API is not available yet: there is no production API endpoint (api.isomap.io does not resolve) and no API keys are issued.
 
 ## Product
 
