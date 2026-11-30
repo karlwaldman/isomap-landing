@@ -1,0 +1,25 @@
+# IsoMap
+
+> IsoMap is a planned isochrone (drive-time) mapping API for developers, aimed at field service, real estate and logistics software. The API is not available yet: there is no production API endpoint (api.isomap.io does not resolve) and no API keys are issued.
+
+## Product
+
+- [IsoMap](https://isomap.io): What the planned API will do, an example request, use cases, the FAQ and an interactive demo that shows sample isochrones on a map.
+- Planned response format (per the homepage): GeoJSON, one Polygon or MultiPolygon feature per time interval, for use with Leaflet, Mapbox GL, Google Maps and other GeoJSON-aware libraries.
+- Planned routing engine (per the homepage): OSRM (Open Source Routing Machine) on OpenStreetMap data.
+
+## Pricing
+
+- [Pricing on the homepage](https://isomap.io): The homepage lists planned pricing of $99/month for 50,000 requests. Nothing can be bought yet.
+
+## Guides
+
+- [What is an isochrone map?](https://isomap.io/blog/isochrone-map-complete-guide): How isochrone maps visualize travel time, with code examples, APIs and use cases in logistics, retail and real estate.
+- [What is an isodistance map?](https://isomap.io/blog/isodistance-map-guide): Equal-distance zones along road networks, API examples, and how they differ from isochrone maps.
+- [What is an isoline map?](https://isomap.io/blog/isoline-map-guide): Isoline (isarithmic) maps, contour lines, algorithms and GIS applications.
+- [Blog](https://isomap.io/blog): All guides on isochrone mapping and GIS APIs.
+
+## Legal
+
+- [Privacy policy](https://isomap.io/privacy)
+- [Terms of service](https://isomap.io/terms)
