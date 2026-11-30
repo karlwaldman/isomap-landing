@@ -1,16 +1,16 @@
 # IsoMap
 
-> IsoMap is an isochrone (drive-time) mapping API for developers. You send a coordinate and one or more time intervals and get the reachable area back as GeoJSON. It is aimed at field service, real estate and logistics software. IsoMap is in private beta: access is by application through the form on the homepage, and there is no self-serve signup or public API endpoint yet.
+> IsoMap is a planned isochrone (drive-time) mapping API for developers, aimed at field service, real estate and logistics software. The API is not available yet: there is no public endpoint, signup or API key.
 
 ## Product
 
-- [IsoMap API](https://isomap.io): What the API does, an example request, use cases, the FAQ and the beta access form.
-- Planned response format (per the homepage; the production API is not live yet): GeoJSON polygons, one Polygon or MultiPolygon feature per interval with travel time as a property, for use with Leaflet, Mapbox GL, Google Maps and other GeoJSON-aware libraries.
-- Routing: the interactive demo on the homepage generates isochrones through OpenRouteService. The production API is planned on self-hosted OSRM (Open Source Routing Machine).
+- [IsoMap](https://isomap.io): What the planned API will do, an example request, use cases, the FAQ and an interactive demo that shows sample isochrones on a map.
+- Planned response format (per the homepage): GeoJSON, one Polygon or MultiPolygon feature per time interval, for use with Leaflet, Mapbox GL, Google Maps and other GeoJSON-aware libraries.
+- Planned routing engine (per the homepage): OSRM (Open Source Routing Machine) on OpenStreetMap data.
 
 ## Pricing
 
-- [Pricing on the homepage](https://isomap.io): Beta testers get 30 days free. Listed pricing after the beta is $99/month for 50,000 requests ($1.98 per 1,000). Higher volumes are priced by email. No payment is taken during the beta.
+- [Pricing on the homepage](https://isomap.io): The homepage lists planned pricing of $99/month for 50,000 requests. Nothing can be bought yet.
 
 ## Guides
 
