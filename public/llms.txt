@@ -5,8 +5,8 @@
 ## Product
 
 - [IsoMap API](https://isomap.io): What the API does, an example request, use cases, the FAQ and the beta access form.
-- Response format: GeoJSON polygons, one Polygon or MultiPolygon feature per interval with travel time as a property. Works with Leaflet, Mapbox GL, Google Maps and other GeoJSON-aware libraries.
-- Routing: built on OSRM (Open Source Routing Machine).
+- Planned response format (per the homepage; the production API is not live yet): GeoJSON polygons, one Polygon or MultiPolygon feature per interval with travel time as a property, for use with Leaflet, Mapbox GL, Google Maps and other GeoJSON-aware libraries.
+- Routing: the interactive demo on the homepage generates isochrones through OpenRouteService. The production API is planned on self-hosted OSRM (Open Source Routing Machine).
 
 ## Pricing
 
